@@ -72,8 +72,8 @@ Perfect if you:
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Quart?style=for-the-badge" />
-  &nbsp;
+  <!-- <img src="https://img.shields.io/badge/Quart?style=for-the-badge" />
+  &nbsp; -->
   <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" />
   &nbsp;
   <img src="https://img.shields.io/badge/Mailcow-FF8C00?style=for-the-badge&logo=mail.ru&logoColor=white" />
