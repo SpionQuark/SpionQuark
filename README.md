@@ -20,11 +20,9 @@
 
 ### 🧾 About me
 
-I might have a bit of brain damage, so I might talk shit sometimes. But I suppose I am nice enough to call myself nice. A few things about me.
+I hate telling others about me. I prefer English as my main language. And that's about it. 
 
-I hate telling others about me, but here it is anyway. I am 18, soon 19, meaning I am still 18. Even though I have German blood, which is apparently something I have in common with Trump, I prefer English as my main language. I still live in Germany, and yes, our politics really tries. Don't talk to me about politics.
-
-My preferred languages, next to English, are Python and JS. I am basically always free, since I put my nearly nonexistent social life on hold to be around for the community instead.
+My preferred languages, next to English, are Python and JS.
 
 If you still need more information, just ask. I am open to ignoring some of you.
 
